@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Book Haven Bookstore - curated reads, staff picks, and custom orders." />
+  <title>Home | Book Haven Bookstore</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="container">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Book Haven Bookstore Home">
+          <div class="logo" aria-hidden="true">BH</div>
+          <div class="brand-title">Book Haven</div>
+        </a>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="gallery.html">Gallery<span class="cart-badge" aria-label="Items in cart">0</span></a>
+          <a href="about.html">About Us</a>
+          <a href="custom.html">Custom Orders</a>
+        </nav>
+
+        <button id="hamburgerBtn" class="hamburger" type="button" aria-controls="mobileNav" aria-expanded="false">
+          Menu
+        </button>
+      </div>
+
+      <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation" aria-expanded="false">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="custom.html">Custom Orders</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+
+  <section class="hero" aria-label="Welcome section">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <div class="kicker">Independent bookstore</div>
+        <h1>Find your next favorite book.</h1>
+        <p>
+          Book Haven is a community-focused bookstore with curated reads, local author events,
+          and friendly recommendations. Stop by, call us, or request a custom order online.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="gallery.html">Browse the Gallery</a>
+          <a class="btn btn-accent" href="custom.html">Request a Custom Order</a>
+          <a class="btn btn-ghost" href="about.html">Business Hours & Contact</a>
+        </div>
+        <p class="help" style="margin-top:12px;">
+          Tip: Use the Gallery page to add items to your cart and review them in the View Cart window.
+        </p>
+      </div>
+
+      <div class="hero-image" aria-hidden="true">
+        <div class="card">
+          <div class="kicker">Featured this week</div>
+          <h2>Staff Picks</h2>
+          <ul>
+            <li>Stich</li>
+            <li>Brie Mine 4Ever</li>
+            <li>Glory Riders</li>
+            <li>Sorcerer's Shadowed Chronicles</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-label="Why visit Book Haven">
+    <h2>Why customers love Book Haven</h2>
+    <div class="grid">
+      <div class="feature">
+        <h3>Curated selection</h3>
+        <p>We highlight books you’ll actually want to read - updated weekly with staff recommendations.</p>
+      </div>
+      <div class="feature">
+        <h3>Community events</h3>
+        <p>Author talks, book clubs, and family story time - check in-store posters for this month’s calendar.</p>
+      </div>
+      <div class="feature">
+        <h3>Custom orders</h3>
+        <p>Looking for a specific title or edition? Submit a request and we’ll confirm availability and pickup.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-label="Call to action">
+    <h2>Call or visit today</h2>
+    <p class="note">
+      <strong>Phone:</strong> (555) 123-4567 &nbsp;|&nbsp;
+      <strong>Address:</strong> 123 Main Street, Yourtown, ST 00000
+      <br />
+      We’re happy to hold books for pickup. If you’re requesting something special, use the Custom Orders page.
+    </p>
+  </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <h3>Sign up for our Newsletter</h3>
+          <p class="m0">Get updates on new arrivals, author events, and staff picks.</p>
+          <form class="subscribe-form" aria-label="Newsletter subscription form">
+            <div class="inline" style="margin-top:10px;">
+              <label class="help" for="index.html-subscribe" style="position:absolute; left:-9999px;">Email</label>
+              <input id="index.html-subscribe" type="email" name="subscribeEmail" placeholder="you@example.com" required />
+              <button class="btn btn-accent" type="submit">Subscribe</button>
+            </div>
+          </form>
+
+          <div class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About Us</a>
+            <a href="custom.html">Custom Orders</a>
+          </div>
+
+          <div class="copyright">© 2026 Book Haven Bookstore (demo site)</div>
+        </div>
+
+        <div>
+          <h3>Visit or Call</h3>
+          <p class="m0">123 Main Street, Yourtown, ST 00000</p>
+          <p class="m0">Phone: (555) 123-4567</p>
+          <p class="m0" style="margin-top:10px;">Follow us:</p>
+          <div class="social" style="margin-top:10px;">
+            <a class="pill" href="#" aria-label="Book Haven on Instagram">Instagram</a>
+            <a class="pill" href="#" aria-label="Book Haven on Facebook">Facebook</a>
+            <a class="pill" href="#" aria-label="Book Haven on X">X</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

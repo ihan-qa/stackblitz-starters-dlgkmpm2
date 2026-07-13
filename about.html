@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Book Haven Bookstore - curated reads, staff picks, and custom orders." />
+  <title>About Us | Book Haven Bookstore</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="container">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Book Haven Bookstore Home">
+          <div class="logo" aria-hidden="true">BH</div>
+          <div class="brand-title">Book Haven</div>
+        </a>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="gallery.html">Gallery<span class="cart-badge" aria-label="Items in cart">0</span></a>
+          <a href="about.html">About Us</a>
+          <a href="custom.html">Custom Orders</a>
+        </nav>
+
+        <button id="hamburgerBtn" class="hamburger" type="button" aria-controls="mobileNav" aria-expanded="false">
+          Menu
+        </button>
+      </div>
+
+      <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation" aria-expanded="false">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="custom.html">Custom Orders</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+
+  <section class="section" aria-label="About Book Haven">
+    <h2>About Us</h2>
+    <p class="m0">
+      Book Haven is a neighborhood bookstore built on recommendations, community events, and a love of reading.
+      We aim to make it easy to discover new authors, find gifts, and order hard-to-find titles.
+    </p>
+  </section>
+
+  <section class="section" aria-label="Business hours">
+    <h2>Business Hours</h2>
+    <div style="overflow:auto;">
+      <table class="table" aria-label="Business hours table">
+        <thead>
+          <tr><th>Day</th><th>Hours</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Monday - Friday</td><td>10:00 AM - 7:00 PM</td></tr>
+          <tr><td>Saturday</td><td>10:00 AM - 6:00 PM</td></tr>
+          <tr><td>Sunday</td><td>12:00 PM - 5:00 PM</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="help">Hours can be updated by editing this table content in about.html.</p>
+  </section>
+
+  <section class="section" aria-label="Contact form section">
+    <h2>Contact Us</h2>
+    <p class="help">Fields marked required must be completed. Phone number is optional.</p>
+
+    <form class="inquiry-form" aria-label="Contact form">
+      <div class="form-row">
+        <label for="name">Name (required)</label>
+        <input id="name" name="name" type="text" autocomplete="name" required />
+      </div>
+
+      <div class="form-row">
+        <label for="email">Email (required)</label>
+        <input id="email" name="email" type="email" autocomplete="email" required />
+      </div>
+
+      <div class="form-row">
+        <label for="phone">Phone (optional)</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" />
+      </div>
+
+      <div class="form-row">
+        <label for="message">Feedback / Order Information (required)</label>
+        <textarea id="message" name="message" required placeholder="Tell us what you’re looking for..."></textarea>
+      </div>
+
+      <div class="inline">
+        <input id="customOrder" name="customOrder" type="checkbox" />
+        <label for="customOrder">This message is a custom order request</label>
+      </div>
+
+      <div class="inline">
+        <button class="btn btn-primary" type="submit">Submit</button>
+        <button class="btn btn-ghost clear-form" type="button">Clear Form</button>
+      </div>
+
+      <p class="help">
+        Data storage note: submitted messages are saved locally in your browser (localStorage) for this prototype.
+        No payment information is collected or stored.
+      </p>
+    </form>
+  </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <h3>Sign up for our Newsletter</h3>
+          <p class="m0">Get updates on new arrivals, author events, and staff picks.</p>
+          <form class="subscribe-form" aria-label="Newsletter subscription form">
+            <div class="inline" style="margin-top:10px;">
+              <label class="help" for="about.html-subscribe" style="position:absolute; left:-9999px;">Email</label>
+              <input id="about.html-subscribe" type="email" name="subscribeEmail" placeholder="you@example.com" required />
+              <button class="btn btn-accent" type="submit">Subscribe</button>
+            </div>
+          </form>
+
+          <div class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About Us</a>
+            <a href="custom.html">Custom Orders</a>
+          </div>
+
+          <div class="copyright">© 2026 Book Haven Bookstore (demo site)</div>
+        </div>
+
+        <div>
+          <h3>Visit or Call</h3>
+          <p class="m0">123 Main Street, Yourtown, ST 00000</p>
+          <p class="m0">Phone: (555) 123-4567</p>
+          <p class="m0" style="margin-top:10px;">Follow us:</p>
+          <div class="social" style="margin-top:10px;">
+            <a class="pill" href="#" aria-label="Book Haven on Instagram">Instagram</a>
+            <a class="pill" href="#" aria-label="Book Haven on Facebook">Facebook</a>
+            <a class="pill" href="#" aria-label="Book Haven on X">X</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

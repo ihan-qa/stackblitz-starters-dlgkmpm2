@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Book Haven Bookstore - curated reads, staff picks, and custom orders." />
+  <title>Gallery | Book Haven Bookstore</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="container">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Book Haven Bookstore Home">
+          <div class="logo" aria-hidden="true">BH</div>
+          <div class="brand-title">Book Haven</div>
+        </a>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="gallery.html">Gallery<span class="cart-badge" aria-label="Items in cart">0</span></a>
+          <a href="about.html">About Us</a>
+          <a href="custom.html">Custom Orders</a>
+        </nav>
+
+        <button id="hamburgerBtn" class="hamburger" type="button" aria-controls="mobileNav" aria-expanded="false">
+          Menu
+        </button>
+      </div>
+
+      <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation" aria-expanded="false">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="custom.html">Custom Orders</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+
+  <section class="section" aria-label="Gallery header">
+    <h2>Gallery</h2>
+    <p class="m0">Browse our selections. Add books to your cart and click “View Cart” to review your choices.</p>
+    <div class="inline" style="margin-top:12px;">
+      <button id="viewCartBtn" class="btn btn-accent" type="button">View Cart</button>
+      <span class="help">Cart items are stored for this session (sessionStorage).</span>
+    </div>
+  </section>
+
+  <section class="section" aria-label="Book products">
+    <h2>Featured titles</h2>
+  </div> <div class="gallery-grid">
+    <article class="product">
+      <img src="assets/images/stich.png" alt="Book cover for Stich" 
+      loading="lazy" />
+      <div class="product-body">
+        <span class="tag">Book</span>
+        <h3 class="m0" style="font-family: Georgia, 'Times New Roman', serif;">Stich</h3>
+        <p class="m0 small">It is a order from My daughter .</p>
+        <div class="product-actions">
+          <span class="price" aria-label="Price">0.99</span>
+          <button class="btn btn-primary add-to-cart" type="button"
+          data-id="ac3" data-title="Sticker Stich" data-price="0.99">
+            Add to Cart
+          </button>
+        </div>
+ 
+    <article class="product">
+      <img src="assets/images/brie-mine-4ever.png" alt="Book cover for Stich" loading="lazy" />
+      <div class="product-body">
+        <span class="tag">Book</span>
+        <h3 class="m0" style="font-family: Georgia, 'Times New Roman', serif;">Brie Mine 4Ever</h3>
+        <p class="m0 small">A playful contemporary romance with heart, humor, and big feelings.</p>
+        <div class="product-actions">
+          <span class="price" aria-label="Price">16.99</span>
+          <button class="btn btn-primary add-to-cart" type="button"
+            data-id="bk1" data-title="Brie Mine 4Ever" data-price="16.99">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    <article class="product">
+      <img src="assets/images/brie-mine-4ever.png" alt="Book cover for Brie Mine 4Ever" loading="lazy" />
+      <div class="product-body">
+        <span class="tag">Book</span>
+        <h3 class="m0" style="font-family: Georgia, 'Times New Roman', serif;">Brie Mine 4Ever</h3>
+        <p class="m0 small">A playful contemporary romance with heart, humor, and big feelings.</p>
+        <div class="product-actions">
+          <span class="price" aria-label="Price">16.99</span>
+          <button class="btn btn-primary add-to-cart" type="button"
+            data-id="bk1" data-title="Brie Mine 4Ever" data-price="16.99">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="product">
+      <img src="assets/images/glory-riders.png" alt="Book cover for Glory Riders" loading="lazy" />
+      <div class="product-body">
+        <span class="tag">Book</span>
+        <h3 class="m0" style="font-family: Georgia, 'Times New Roman', serif;">Glory Riders</h3>
+        <p class="m0 small">Fast-paced adventure fiction about teamwork, risk, and going the distance.</p>
+        <div class="product-actions">
+          <span class="price" aria-label="Price">18.99</span>
+          <button class="btn btn-primary add-to-cart" type="button"
+            data-id="bk2" data-title="Glory Riders" data-price="18.99">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="product">
+      <img src="assets/images/sorcerers-shadowed-chronicles.png" alt="Book cover for Sorcerer's Shadowed Chronicles" loading="lazy" />
+      <div class="product-body">
+        <span class="tag">Book</span>
+        <h3 class="m0" style="font-family: Georgia, 'Times New Roman', serif;">Sorcerer's Shadowed Chronicles</h3>
+        <p class="m0 small">A dark fantasy tale of magic, secrets, and a kingdom on the edge.</p>
+        <div class="product-actions">
+          <span class="price" aria-label="Price">21.99</span>
+          <button class="btn btn-primary add-to-cart" type="button"
+            data-id="bk3" data-title="Sorcerer's Shadowed Chronicles" data-price="21.99">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="product">
+      <img src="assets/images/magazine-ball.png" alt="Magazine cover titled BALL" loading="lazy" />
+      <div class="product-body">
+        <span class="tag">Magazine</span>
+        <h3 class="m0" style="font-family: Georgia, 'Times New Roman', serif;">BALL Magazine</h3>
+        <p class="m0 small">Stories and highlights from the world of sports culture.</p>
+        <div class="product-actions">
+          <span class="price" aria-label="Price">9.99</span>
+          <button class="btn btn-primary add-to-cart" type="button"
+            data-id="mg1" data-title="BALL Magazine" data-price="9.99">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="product">
+      <img src="assets/images/magazine-travel.png" alt="Magazine cover titled TRAVEL" loading="lazy" />
+      <div class="product-body">
+        <span class="tag">Magazine</span>
+        <h3 class="m0" style="font-family: Georgia, 'Times New Roman', serif;">TRAVEL Magazine</h3>
+        <p class="m0 small">Destination inspiration and tips for your next adventure.</p>
+        <div class="product-actions">
+          <span class="price" aria-label="Price">10.99</span>
+          <button class="btn btn-primary add-to-cart" type="button"
+            data-id="mg2" data-title="TRAVEL Magazine" data-price="10.99">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="product">
+      <img src="assets/images/magazine-eat.png" alt="Magazine cover titled EAT" loading="lazy" />
+      <div class="product-body">
+        <span class="tag">Magazine</span>
+        <h3 class="m0" style="font-family: Georgia, 'Times New Roman', serif;">EAT Magazine</h3>
+        <p class="m0 small">Food stories, seasonal recipes, and local favorites.</p>
+        <div class="product-actions">
+          <span class="price" aria-label="Price">10.99</span>
+          <button class="btn btn-primary add-to-cart" type="button"
+            data-id="mg3" data-title="EAT Magazine" data-price="10.99">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="product">
+      <img src="assets/images/book-haven-notebook.png" alt="Book Haven Bookstore notebook cover" loading="lazy" />
+      <div class="product-body">
+        <span class="tag">Stationery</span>
+        <h3 class="m0" style="font-family: Georgia, 'Times New Roman', serif;">Book Haven Notebook</h3>
+        <p class="m0 small">A kraft-style notebook for notes, journaling, and reading lists.</p>
+        <div class="product-actions">
+          <span class="price" aria-label="Price">7.99</span>
+          <button class="btn btn-primary add-to-cart" type="button"
+            data-id="st1" data-title="Book Haven Notebook" data-price="7.99">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="product">
+      <img src="assets/images/stickers-pack.png" alt="Sticker pack with bookstore-themed designs" loading="lazy" />
+      <div class="product-body">
+        <span class="tag">Accessories</span>
+        <h3 class="m0" style="font-family: Georgia, 'Times New Roman', serif;">Sticker Pack</h3>
+        <p class="m0 small">A set of bookstore-themed stickers, perfect for laptops and journals.</p>
+        <div class="product-actions">
+          <span class="price" aria-label="Price">4.99</span>
+          <button class="btn btn-primary add-to-cart" type="button"
+            data-id="ac1" data-title="Sticker Pack" data-price="4.99">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="product">
+      <img src="assets/images/tote-bag-read.png" alt="Canvas tote bag with the word READ" loading="lazy" />
+      <div class="product-body">
+        <span class="tag">Accessories</span>
+        <h3 class="m0" style="font-family: Georgia, 'Times New Roman', serif;">READ Tote Bag</h3>
+        <p class="m0 small">Reusable canvas tote bag with bold 'READ' print.</p>
+        <div class="product-actions">
+          <span class="price" aria-label="Price">14.99</span>
+          <button class="btn btn-primary add-to-cart" type="button"
+            data-id="ac2" data-title="READ Tote Bag" data-price="14.99">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </article>
+  </div>
+  </section>
+
+  <!-- Cart Modal -->
+  <div id="cartModalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Shopping cart dialog">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 class="modal-title">Your Cart</h3>
+        <button id="cartCloseBtn" class="modal-close" type="button" aria-label="Close cart dialog">Close</button>
+      </div>
+      <div class="modal-body">
+        <p id="cartEmpty" class="note" style="display:none; margin-top:0;">Your cart is empty. Add items from the Gallery.</p>
+        <ol id="cartList" class="cart-list"></ol>
+        <div class="cart-summary" aria-label="Cart total summary">
+          <strong>Total:</strong>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <p class="help">Processing an order clears the cart in this prototype.</p>
+      </div>
+      <div class="modal-actions">
+        <button id="clearCartBtn" class="btn btn-ghost" type="button">Clear Cart</button>
+        <button id="processOrderBtn" class="btn btn-primary" type="button">Process Order</button>
+      </div>
+    </div>
+  </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <h3>Sign up for our Newsletter</h3>
+          <p class="m0">Get updates on new arrivals, author events, and staff picks.</p>
+          <form class="subscribe-form" aria-label="Newsletter subscription form">
+            <div class="inline" style="margin-top:10px;">
+              <label class="help" for="gallery.html-subscribe" style="position:absolute; left:-9999px;">Email</label>
+              <input id="gallery.html-subscribe" type="email" name="subscribeEmail" placeholder="you@example.com" required />
+              <button class="btn btn-accent" type="submit">Subscribe</button>
+            </div>
+          </form>
+
+          <div class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About Us</a>
+            <a href="custom.html">Custom Orders</a>
+          </div>
+
+          <div class="copyright">© 2026 Book Haven Bookstore (demo site)</div>
+        </div>
+
+        <div>
+          <h3>Visit or Call</h3>
+          <p class="m0">123 Main Street, Yourtown, ST 00000</p>
+          <p class="m0">Phone: (555) 123-4567</p>
+          <p class="m0" style="margin-top:10px;">Follow us:</p>
+          <div class="social" style="margin-top:10px;">
+            <a class="pill" href="#" aria-label="Book Haven on Instagram">Instagram</a>
+            <a class="pill" href="#" aria-label="Book Haven on Facebook">Facebook</a>
+            <a class="pill" href="#" aria-label="Book Haven on X">X</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
